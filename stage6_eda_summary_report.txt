@@ -1,0 +1,31 @@
+======================================================================
+EDA SUMMARY REPORT
+======================================================================
+
+Dataset Shape: (100, 12)
+Total Records: 100
+Total Features: 12
+
+Data Types:
+  int64: ['customer_id', 'age', 'satisfaction', 'purchase_year', 'purchase_month']
+  float64: ['purchase_amount']
+  str: ['purchase_date', 'category', 'age_group', 'spending_level', 'purchase_day_of_week', 'satisfaction_level']
+
+Missing Data:
+  No missing values found!
+
+Numerical Features Statistics:
+  customer_id: mean=50.50, std=29.01, range=[1.00, 100.00]
+  age: mean=50.27, std=19.18, range=[19.00, 79.00]
+  purchase_amount: mean=2454.30, std=1364.57, range=[52.58, 4988.82]
+  satisfaction: mean=3.14, std=1.44, range=[1.00, 5.00]
+  purchase_year: mean=2024.00, std=0.00, range=[2024.00, 2024.00]
+  purchase_month: mean=6.79, std=3.11, range=[1.00, 12.00]
+
+Categorical Features:
+  purchase_date: 82 unique values
+  category: 4 unique values
+  age_group: 4 unique values
+  spending_level: 3 unique values
+  purchase_day_of_week: 7 unique values
+  satisfaction_level: 3 unique values

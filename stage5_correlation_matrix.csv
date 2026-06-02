@@ -1,0 +1,4 @@
+,age,purchase_amount,satisfaction
+age,1.0,0.1488,-0.0263
+purchase_amount,0.1488,1.0,-0.0794
+satisfaction,-0.0263,-0.0794,1.0
